@@ -32,3 +32,10 @@ Research-driven project focusing on personalized advisory using Machine Learning
 ### Database
 Ensure PostgreSQL is running and credentials in `backend/.env` match.
 (See `app/core/config.py` for defaults).
+
+### Appendix 
+
+<img src="FireShot Capture 001 - Smart Trek - localhost.png">
+<img src="FireShot Capture 002 - Smart Trek - localhost.png">
+<img src="FireShot Capture 004 - Smart Trek - localhost.png">
+<img src="FireShot Capture 006 - Smart Trek - localhost.png">
