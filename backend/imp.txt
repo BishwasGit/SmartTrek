@@ -1,0 +1,9 @@
+1. python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && alembic init migrations
+
+2. python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && alembic init migrations
+
+3. source venv/bin/activate && alembic revision --autogenerate -m "Initial_migration"
+
+4. source venv/bin/activate && alembic upgrade head
+
+5. 

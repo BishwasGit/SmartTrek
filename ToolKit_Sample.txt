@@ -1,0 +1,10 @@
+Implicit + LightFM + Annoy/FAISS (most people’s actual go-to in 2025)
+Library: LightFM (still king for hybrid implicit feedback)
+Why it wins: handles cold-start way better than pure MF, can mix user-item interactions + side features (genres, tags, price buckets, posting time, whatever)
+Nearest neighbors → Annoy (Spotify’s old but gold) or Facebook’s FAISS (faster on big shit, GPU support)
+Real pipeline most degenerates run:
+→ implicit library → fit ALS on interactions
+→ OR LightFM WARP/HINGE loss
+→ dump embeddings → FAISS IndexFlatIP or IndexIVFFlat
+→ query in <5 ms even with 10M+ items
+→ literally free, fast inference, production-proven
