@@ -35,7 +35,9 @@ Ensure PostgreSQL is running and credentials in `backend/.env` match.
 
 ### Appendix 
 
-<img src="FireShot Capture 001 - Smart Trek - localhost.png">
-<img src="FireShot Capture 002 - Smart Trek - localhost.png">
-<img src="FireShot Capture 004 - Smart Trek - localhost.png">
-<img src="FireShot Capture 006 - Smart Trek - localhost.png">
+<img src="1.png">
+<img src="2.png">
+<img src="3.png">
+<img src="4.png">
+<img src="5.png">
+<img src="6.png">
